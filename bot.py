@@ -5,7 +5,7 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, C
 
 # ←←←←←←←←←←←←←←←←←←←←←←←←
 # ВСТАВЬ СВОЙ ТОКЕН СЮДА
-TOKEN = "8493362436:AAEmdMc-0aocKIW6gOnoUD2fRXs0X7tx4Rg"
+TOKEN = "8328939564:AAG7i6Nswm3O0Fol0S3rM76mBeyhYwcYxkE"
 # ←←←←←←←←←←←←←←←←←←←←←←←←
 
 def get_data(icao):
